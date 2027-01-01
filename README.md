@@ -16,3 +16,8 @@ https://youcineguia.com/
 Independent guide to the Panera Bread menu, prices, nutrition and rewards. Unofficial guide, not affiliated with Panera Bread.
 
 https://panerabreadmenuu.com/
+
+## Pawfect Picks
+Practical dog food and nutrition guides: transition charts, mixing ratios, label reading and feeding tools. Educational guides, not veterinary advice.
+
+https://pawfectpicks.online/
