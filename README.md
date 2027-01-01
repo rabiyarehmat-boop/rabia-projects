@@ -11,3 +11,8 @@ https://spellingbeehub.com/
 Guia informativo sobre o YouCine no Brasil: riscos, alternativas legais e respostas claras. Sem downloads.
 
 https://youcineguia.com/
+
+## Panera Menu Guide
+Independent guide to the Panera Bread menu, prices, nutrition and rewards. Unofficial guide, not affiliated with Panera Bread.
+
+https://panerabreadmenuu.com/
